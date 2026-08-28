@@ -140,7 +140,7 @@ function App() {
               
               {/* Subtitle */}
               <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                Experience seamless coordination between your professional commitments and personal moments with AI-powered intelligence.
+                Real-time status sharing, location intelligence, and seamless communication that keeps you connected AND protected.
               </p>
               
               {/* Key Features */}
@@ -163,10 +163,10 @@ function App() {
                 
                 <div className="group bg-white/80 backdrop-blur-sm rounded-2xl p-6 border border-gray-200/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
                   <div className="w-14 h-14 bg-gradient-to-br from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                    <Brain className="w-7 h-7 text-white" />
+                    <MapPin className="w-7 h-7 text-white" />
                   </div>
-                  <h3 className="font-bold text-gray-900 mb-3 text-lg">AI-Powered Intelligence</h3>
-                  <p className="text-gray-600 leading-relaxed">DIYA AI learns your patterns and proactively manages communications across all life contexts</p>
+                  <h3 className="font-bold text-gray-900 mb-3 text-lg">Location Intelligence</h3>
+                  <p className="text-gray-600 leading-relaxed">See where friends are in real-time, get nearby alerts, and never miss spontaneous meetups</p>
                 </div>
               </div>
 
@@ -223,62 +223,68 @@ function App() {
                   </div>
                 </div>
                 
-                {/* AI Demo Card */}
+                {/* Features Showcase Card */}
                 <div className="bg-white/90 backdrop-blur-sm rounded-3xl p-8 shadow-2xl border border-gray-200/50">
                   <div className="flex items-center space-x-4 mb-6">
                     <div className="w-14 h-14 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
-                      <MessageCircle className="w-7 h-7 text-white" />
+                      <MapPin className="w-7 h-7 text-white" />
                     </div>
                     <div>
-                      <div className="font-bold text-xl text-gray-900">DIYA AI Assistant</div>
-                      <div className="text-gray-500 font-medium">Smart conversation scenarios</div>
+                      <div className="font-bold text-xl text-gray-900">Live Status & Location</div>
+                      <div className="text-gray-500 font-medium">See what friends are doing NOW</div>
                     </div>
                   </div>
                   
-                  {/* Chat Interface */}
-                  <div className="bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl p-6 border border-gray-100 max-h-80 overflow-y-auto">
-                    <div className="space-y-4">
-                      {/* User Message */}
-                      <div className="flex justify-end">
-                        <div className="bg-gradient-to-r from-blue-500 to-indigo-500 text-white px-5 py-3 rounded-2xl rounded-br-md max-w-xs shadow-md">
-                          <div className="text-sm font-medium">Hi DIYA! 👋</div>
+                  {/* Status Examples */}
+                  <div className="space-y-3">
+                    <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-4 border border-blue-100">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">S</div>
+                        <div className="flex-1">
+                          <div className="font-semibold text-gray-900">Sarah</div>
+                          <div className="text-sm text-gray-600">🎬 Watching movie - Until 10 PM</div>
                         </div>
+                        <div className="text-xs text-blue-600 font-medium">500m away</div>
                       </div>
-                      
-                      {/* AI Response */}
-                      <div className="flex justify-start">
-                        <div className="bg-white text-gray-800 px-5 py-3 rounded-2xl rounded-bl-md max-w-xs border border-gray-200 shadow-sm">
-                          <div className="text-sm">Hello! I'm here to help you coordinate with your team. What would you like to do?</div>
+                    </div>
+                    
+                    <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-4 border border-green-100">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">M</div>
+                        <div className="flex-1">
+                          <div className="font-semibold text-gray-900">Mike</div>
+                          <div className="text-sm text-gray-600">☕ At Starbucks - Free to chat</div>
                         </div>
+                        <div className="text-xs text-green-600 font-medium">200m away</div>
                       </div>
-                      
-                      {/* User Query */}
-                      <div className="flex justify-end">
-                        <div className="bg-gradient-to-r from-blue-500 to-indigo-500 text-white px-5 py-3 rounded-2xl rounded-br-md max-w-xs shadow-md">
-                          <div className="text-sm font-medium">@sarah free for dinner after her movie?</div>
+                    </div>
+                    
+                    <div className="bg-gradient-to-br from-red-50 to-orange-50 rounded-2xl p-4 border border-red-100">
+                      <div className="flex items-center space-x-3">
+                        <div className="w-10 h-10 bg-red-500 rounded-full flex items-center justify-center text-white font-bold">R</div>
+                        <div className="flex-1">
+                          <div className="font-semibold text-gray-900">Raj</div>
+                          <div className="text-sm text-gray-600">🚗 Driving - Do not disturb</div>
                         </div>
-                      </div>
-                      
-                      {/* AI Smart Response */}
-                      <div className="flex justify-start">
-                        <div className="bg-white text-gray-800 px-5 py-3 rounded-2xl rounded-bl-md max-w-xs border border-gray-200 shadow-sm">
-                          <div className="text-sm">Sarah's movie ends at 10 PM. She's free after that and loves late-night dining! I'll let her know. 🍽️</div>
-                        </div>
+                        <div className="text-xs text-red-600 font-medium">3km away</div>
                       </div>
                     </div>
                   </div>
                   
-                  {/* Quick Action Buttons */}
-                  <div className="flex gap-2 flex-wrap mt-4">
-                    <button className="text-xs bg-gradient-to-r from-blue-100 to-indigo-100 text-blue-700 px-4 py-2 rounded-full hover:from-blue-200 hover:to-indigo-200 transition-all duration-200 font-medium shadow-sm">
-                      "Going to airport"
-                    </button>
-                    <button className="text-xs bg-gradient-to-r from-green-100 to-emerald-100 text-green-700 px-4 py-2 rounded-full hover:from-green-200 hover:to-emerald-200 transition-all duration-200 font-medium shadow-sm">
-                      "Movie night plans?"
-                    </button>
-                    <button className="text-xs bg-gradient-to-r from-purple-100 to-pink-100 text-purple-700 px-4 py-2 rounded-full hover:from-purple-200 hover:to-pink-200 transition-all duration-200 font-medium shadow-sm">
-                      "Weekend vacation?"
-                    </button>
+                  {/* Quick Stats */}
+                  <div className="grid grid-cols-3 gap-3 mt-6">
+                    <div className="text-center p-3 bg-gray-50 rounded-xl">
+                      <div className="text-2xl font-bold text-blue-600">12</div>
+                      <div className="text-xs text-gray-600">Friends Online</div>
+                    </div>
+                    <div className="text-center p-3 bg-gray-50 rounded-xl">
+                      <div className="text-2xl font-bold text-green-600">3</div>
+                      <div className="text-xs text-gray-600">Nearby Now</div>
+                    </div>
+                    <div className="text-center p-3 bg-gray-50 rounded-xl">
+                      <div className="text-2xl font-bold text-purple-600">8</div>
+                      <div className="text-xs text-gray-600">New Stories</div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -309,7 +315,7 @@ function App() {
             {[
               { icon: Download, title: 'Download & Set Up', description: 'Quick registration with phone verification' },
               { icon: Users, title: 'Connect & Sync', description: 'Import contacts and build your network' },
-              { icon: MessageCircle, title: 'Share & Coordinate', description: 'Set statuses and start using DIYA AI' },
+              { icon: MessageCircle, title: 'Share & Coordinate', description: 'Set statuses and share your location' },
               { icon: Heart, title: 'Stay In Sync', description: 'Enjoy effortless communication and coordination' }
             ].map((step, index) => (
               <div key={index} className="text-center" data-aos="fade-up" data-aos-delay={index * 100}>
@@ -423,10 +429,10 @@ function App() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { icon: Brain, title: 'AI-Powered', description: 'Advanced natural language processing for intelligent responses', delay: 0 },
-              { icon: Zap, title: 'Real-Time', description: 'WebSocket technology for instant updates and notifications', delay: 100 },
-              { icon: Globe, title: 'Cross-Platform', description: 'Available on both iOS and Android with native performance', delay: 200 },
-              { icon: Shield, title: 'Secure', description: 'End-to-end encryption and biometric authentication', delay: 300 }
+              { icon: MapPin, title: 'Location Intelligence', description: 'Real-time location tracking with privacy-first design and beautiful 3D maps', delay: 0 },
+              { icon: Zap, title: 'Real-Time Updates', description: 'WebSocket technology for instant status updates and notifications', delay: 100 },
+              { icon: Globe, title: 'Cross-Platform', description: 'Available on iOS, Android, Web, Desktop, and Wearables', delay: 200 },
+              { icon: Shield, title: 'Privacy & Security', description: 'End-to-end encryption, ghost mode, and granular privacy controls', delay: 300 }
             ].map((tech) => (
               <div
                 key={tech.title}

@@ -36,9 +36,9 @@ const AppShowcaseSection = () => {
   const coreFeatures = [
     {
       icon: MessageCircle,
-      title: 'Intelligent Messaging',
-      description: 'DIYA AI processes and prioritizes messages based on context, urgency, and your current activity. Whether you\'re in a work meeting or enjoying family time, messages are handled appropriately.',
-      benefits: ['Context-aware responses', 'Priority filtering', 'Smart scheduling', 'Auto-categorization']
+      title: 'Smart Messaging',
+      description: 'Rich messaging with text, voice notes, files, and more. Disappearing messages, read receipts, and smart notifications keep you connected without overwhelming you.',
+      benefits: ['Rich media support', 'Priority notifications', 'Read receipts', 'Disappearing messages']
     },
     {
       icon: Video,
